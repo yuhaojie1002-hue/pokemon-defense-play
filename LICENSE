@@ -6,4 +6,8 @@
 
 本作是非官方同人游戏。宝可梦角色、名称、商标、插画等第三方内容归各自权利人所有。本许可仅涵盖本项目有权授权的内容。
 
+PixelFX 特效部分适用原作者的 MIT 许可。版权声明与许可全文随游戏收录于 assets/pixelfx/SOURCES.md。
+
+Phaser 3.90.0 的时钟与空间索引模块适用 MIT 许可。来源为 https://github.com/phaserjs/phaser/tree/v3.90.0 ，许可全文在 phaser-core.js 和发布版 JavaScript 包的 Phaser 声明中。
+
 适用法律规定不得排除的权利，以及 GitHub 服务条款授予用户查看公开仓库、在平台内创建分支副本（fork）等权限，均依其规定。
